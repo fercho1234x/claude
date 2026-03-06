@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__playwright",
+      "Bash(npm test:*)",
+      "Bash(npm audit:*)",
+      "Bash(node:*)",
+      "Bash(npm install:*)",
+      "mcp__playwright__browser_navigate",
+      "Bash(npm run:*)",
+      "mcp__playwright__browser_take_screenshot",
+      "Bash(curl:*)",
+      "Bash(python:*)",
+      "Bash(taskkill:*)",
+      "Bash(cmd:*)"
+    ]
+  }
+}
